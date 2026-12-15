@@ -1,0 +1,49 @@
+azerbaijani-ner
+Copyright 2026 Kazim Mammadli (https://github.com/KazimMammadli)
+
+Azerbaijani Named Entity Recognition — data auditing, leak-free group re-split,
+word-level IOB2 CRF training, evaluation, and raw-text inference.
+
+Licensing of this repository:
+- Source code (`src/`, `scripts/`, `notebooks/`, `kaggle/`, `tests/`):
+  Apache License, Version 2.0 (`LICENSE`, https://www.apache.org/licenses/LICENSE-2.0).
+- Documentation, guidelines, reports, and original curated multi-domain benchmarks
+  (`README.md`, `MODEL_CARD.md`, `GUIDELINES.md`, `reports/`, `data/benchmarks/`):
+  Creative Commons Attribution 4.0 International (CC BY 4.0,
+  https://creativecommons.org/licenses/by/4.0/).
+- Trained model weights, third-party datasets (`azWikiNER`, `WikiANN`), derived re-split CoNLL
+  files (`data/resplit/*.conll`), and external entity-free negative corpora are not distributed
+  in this repository.
+
+The code downloads or builds on the following third-party works. They keep their own licences:
+
+1. azWikiNER v1.0.0 (Kamran Ibiyev & Attila Novák)
+   Licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0,
+   https://creativecommons.org/licenses/by-sa/4.0/). The underlying text originates from
+   Wikipedia via WikiANN and is share-alike.
+   DOI: https://doi.org/10.5281/zenodo.22019336
+   Reference: Kamran Ibiyev and Attila Novák, "Using Zero-Shot Transfer to Initialize azWikiNER,
+   a Gold Standard Named Entity Corpus for the Azerbaijani Language", TSD 2021, LNCS 12848,
+   pp. 305–317, doi:10.1007/978-3-030-83527-9_26.
+   Usage: Downloaded locally by the user (not redistributed here); `GPE` and `FAC` are mapped to
+   `LOC` and all other non-`PER`/`ORG`/`LOC` tags are mapped to `O` (`src/azwikiner.py`), then
+   re-split into leak-free groups via `src/resplit.py`.
+   This notice does not imply endorsement by the licensors.
+
+2. WikiANN (`unimelb-nlp/wikiann`, `az` split)
+   Licensed under the Open Data Commons Attribution License (ODC-BY 1.0); underlying text
+   originates from Wikipedia (CC BY-SA 3.0 / 4.0).
+   Reference: Xiaoman Pan et al., "Cross-lingual Name Tagging and Linking for 282 Languages",
+   ACL 2017; Afshin Rahimi et al., "Massively Multilingual Transfer for NER", ACL 2019.
+   Usage: Loaded on demand via Hugging Face `datasets`, not redistributed here.
+
+3. XLM-RoBERTa (`xlm-roberta-base`, `xlm-roberta-large`)
+   Copyright (c) Facebook, Inc. and its affiliates. Licensed under the MIT License.
+   Reference: Alexis Conneau et al., "Unsupervised Cross-lingual Representation Learning at
+   Scale", ACL 2020, arXiv:1911.02116.
+
+4. Multilingual BERT (`bert-base-multilingual-cased`)
+   Copyright Google Research. Licensed under the Apache License, Version 2.0
+   (https://www.apache.org/licenses/LICENSE-2.0).
+   Reference: Jacob Devlin et al., "BERT: Pre-training of Deep Bidirectional Transformers for
+   Language Understanding", NAACL 2019, arXiv:1810.04805.

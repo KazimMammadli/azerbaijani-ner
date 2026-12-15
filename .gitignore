@@ -1,0 +1,51 @@
+# Python & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments & caches
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+
+# Training outputs, tracking stores, logs, checkpoints
+mlruns/
+mlartifacts/
+mlflow.db
+outputs/
+checkpoints/
+wandb/
+logs/
+models/
+kaggle_outputs/
+
+# Third-party and derived datasets (not distributed)
+data/external/
+data/negatives/
+data/raw/
+data/annotated/
+data/resplit/*.conll

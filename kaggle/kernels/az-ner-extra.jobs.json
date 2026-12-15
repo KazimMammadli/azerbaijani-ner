@@ -1,0 +1,8 @@
+[
+ {"model": "mbert", "loss": "plain", "neg_ratio": 0.0, "seed": 42},
+ {"model": "xlmr", "loss": "weighted", "neg_ratio": 0.0, "seed": 42},
+ {"model": "xlmr", "loss": "weighted", "neg_ratio": 0.0, "seed": 43},
+ {"model": "mbert", "loss": "plain", "neg_ratio": 0.0, "seed": 43},
+ {"model": "mbert", "loss": "plain", "neg_ratio": 0.0, "seed": 44},
+ {"model": "xlmr", "loss": "weighted", "neg_ratio": 0.0, "seed": 44}
+]

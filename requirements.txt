@@ -1,0 +1,13 @@
+# Versions of the environment the test suite was run with (Python 3.11).
+# For CPU-only installs / CI, install PyTorch CPU wheels first:
+#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+# For CUDA GPU training, install the matching PyTorch CUDA wheel from https://pytorch.org.
+
+torch==2.5.1
+transformers==5.16.1
+datasets==5.0.1
+accelerate==1.14.0
+mlflow==3.15.2
+scikit-learn==1.9.0
+seqeval==1.2.2
+pytest==9.2.0

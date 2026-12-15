@@ -1,0 +1,28 @@
+[
+  {
+    "model": "xlmr",
+    "loss": "plain",
+    "neg_ratio": 0.0,
+    "seed": 42,
+    "batch_size": 16,
+    "run_name": "kaggle-resplit-bs-armC-s42-bs16",
+    "train_file": "data/resplit/train_gold.conll",
+    "val_file": "data/resplit/val_gold.conll",
+    "test_files": {
+      "resplit_val": "data/resplit/val_gold.conll"
+    }
+  },
+  {
+    "model": "xlmr",
+    "loss": "plain",
+    "neg_ratio": 0.0,
+    "seed": 42,
+    "batch_size": 32,
+    "run_name": "kaggle-resplit-bs-armC-s42-bs32",
+    "train_file": "data/resplit/train_gold.conll",
+    "val_file": "data/resplit/val_gold.conll",
+    "test_files": {
+      "resplit_val": "data/resplit/val_gold.conll"
+    }
+  }
+]

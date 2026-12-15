@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, benchmarks, or evaluation protocol, please cite it as below."
+title: "azerbaijani-ner: Azerbaijani Named Entity Recognition with leak-free group splitting and IOB2-constrained CRF"
+type: software
+authors:
+  - family-names: Mammadli
+    given-names: Kazim
+repository-code: "https://github.com/KazimMammadli/azerbaijani-ner"
+license: Apache-2.0
+version: "2.0"
+date-released: "2026-12-15"
+keywords:
+  - named entity recognition
+  - NER
+  - Azerbaijani
+  - XLM-RoBERTa
+  - CRF
+  - data leakage
+  - NLP

@@ -1,0 +1,20 @@
+[
+ {
+  "account": "main",
+  "token_file": null,
+  "items": [
+   {
+    "slug": "kazimmammadli/az-ner-negatives-train",
+    "dir": null
+   },
+   {
+    "slug": "kazimmammadli/az-ner-neg-seeds",
+    "dir": "kaggle/kernels/az-ner-neg-seeds"
+   },
+   {
+    "slug": "kazimmammadli/az-ner-extra",
+    "dir": "kaggle/kernels/az-ner-extra"
+   }
+  ]
+ }
+]

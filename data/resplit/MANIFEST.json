@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "template_cap": 100,
+  "near_dup_threshold": 0.8,
+  "ratios": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "files": {
+    "test_gold.conll": "a11c78d80b68de27f1da15589e2a605179df8db927caf49b54abee82fb58cdd4",
+    "train_gold.conll": "f79d6184fead624fe3da936c0e9276a29888ef97bf5e9705a04e8087e62d3a5c",
+    "train_matched_gold.conll": "f1dea7396670a3c853797eb79199cbe11374f635db4e2d1a186e4fbbbc5f884b",
+    "train_matched_silver.conll": "306912ef0208a10caf62a8fc3aab2a41d5027d15257e7c9574fd2e572e3765a2",
+    "val_gold.conll": "b903a9057155ba5358d0ba661753712bb28b8bf1c73ff2df734b22e74f656422",
+    "groups.json": "c6570dcd57baf8b9faa82cd452f60fbbec0c9cb965f4d2e7d1e8dc010e9bbb0f"
+  }
+}

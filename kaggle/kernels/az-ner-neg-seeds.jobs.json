@@ -1,0 +1,38 @@
+[
+ {
+  "model": "xlmr",
+  "loss": "plain",
+  "neg_ratio": 0.0,
+  "seed": 43
+ },
+ {
+  "model": "xlmr",
+  "loss": "plain",
+  "neg_ratio": 0.0,
+  "seed": 44
+ },
+ {
+  "model": "xlmr",
+  "loss": "plain",
+  "neg_ratio": 0.1,
+  "seed": 43
+ },
+ {
+  "model": "xlmr",
+  "loss": "plain",
+  "neg_ratio": 0.1,
+  "seed": 44
+ },
+ {
+  "model": "xlmr",
+  "loss": "plain",
+  "neg_ratio": 0.2,
+  "seed": 43
+ },
+ {
+  "model": "xlmr",
+  "loss": "plain",
+  "neg_ratio": 0.2,
+  "seed": 44
+ }
+]

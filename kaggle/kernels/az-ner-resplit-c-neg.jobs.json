@@ -1,0 +1,44 @@
+[
+ {
+  "model": "xlmr",
+  "loss": "plain",
+  "neg_ratio": 0.18307194727527917,
+  "seed": 42,
+  "batch_size": 16,
+  "run_name": "kaggle-resplit-armCneg-s42",
+  "train_file": "data/resplit/train_gold.conll",
+  "val_file": "data/resplit/val_gold.conll",
+  "test_files": {
+   "resplit_val": "data/resplit/val_gold.conll",
+   "resplit_test": "data/resplit/test_gold.conll"
+  }
+ },
+ {
+  "model": "xlmr",
+  "loss": "plain",
+  "neg_ratio": 0.18307194727527917,
+  "seed": 43,
+  "batch_size": 16,
+  "run_name": "kaggle-resplit-armCneg-s43",
+  "train_file": "data/resplit/train_gold.conll",
+  "val_file": "data/resplit/val_gold.conll",
+  "test_files": {
+   "resplit_val": "data/resplit/val_gold.conll",
+   "resplit_test": "data/resplit/test_gold.conll"
+  }
+ },
+ {
+  "model": "xlmr",
+  "loss": "plain",
+  "neg_ratio": 0.18307194727527917,
+  "seed": 44,
+  "batch_size": 16,
+  "run_name": "kaggle-resplit-armCneg-s44",
+  "train_file": "data/resplit/train_gold.conll",
+  "val_file": "data/resplit/val_gold.conll",
+  "test_files": {
+   "resplit_val": "data/resplit/val_gold.conll",
+   "resplit_test": "data/resplit/test_gold.conll"
+  }
+ }
+]

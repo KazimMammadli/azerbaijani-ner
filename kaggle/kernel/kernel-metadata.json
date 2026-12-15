@@ -1,0 +1,13 @@
+{
+  "id": "kazimmammadli/az-ner-negatives-train",
+  "title": "az-ner-negatives-train",
+  "code_file": "train_negatives.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["kazimmammadli/az-ner-src"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

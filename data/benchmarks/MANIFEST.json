@@ -1,0 +1,34 @@
+{
+  "files": {
+    "generalization_val.jsonl": {
+      "sha256": "1417d2e860cca4a8d9c0dd115b8484300eb0388c056a1e558012b61a3a7b9a5f",
+      "n_sents": 100,
+      "domains": {
+        "news_official": 25,
+        "informal_lowercase": 25,
+        "allcaps_official": 25,
+        "hard_negatives": 25
+      },
+      "entity_counts": {
+        "PER": 23,
+        "LOC": 28,
+        "ORG": 46
+      }
+    },
+    "generalization_test.jsonl": {
+      "sha256": "cc2a546f876aa8d2ca082cad0ecf7ecdecf04644261cc3554c8323b1ae9fed95",
+      "n_sents": 100,
+      "domains": {
+        "news_official": 25,
+        "informal_lowercase": 25,
+        "allcaps_official": 25,
+        "hard_negatives": 25
+      },
+      "entity_counts": {
+        "ORG": 50,
+        "LOC": 27,
+        "PER": 22
+      }
+    }
+  }
+}
