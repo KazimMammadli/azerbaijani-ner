@@ -42,8 +42,6 @@ Frozen test sets: `data/resplit/test_gold.conll` (`1,677` sentences / `1,428` gr
 | Arm E s43 | `ef42041f` | 37.05 | 0.9179 | 0.9140 | 0.7490 | 0.9442 | 0.9025 | 0.8442 | 0.0122 | `0.8283` (`0.7755` / `0.8764` / `0.9412` / `0.5641` / `0.0800`) | 0.8639 |
 | Arm E s44 | `cc36f09d` | 33.88 | 0.9178 | 0.9091 | 0.7640 | 0.9431 | 0.9003 | 0.8553 | 0.0082 | `0.8557` (`0.8172` / `0.8864` / `0.9552` / `0.6316` / `0.0400`) | **0.8720** |
 
-**Operational note (`/kaggle/working` 20 GB disk quota on Arm E):** During the first 2×T4 Kaggle session (GPU0: `s42` then `s44`; GPU1: `s43`), simultaneous epoch-2 `xlm-roberta-large` optimizer checkpoints exhausted the 20 GB `/kaggle/working` disk (`inline_container.cc` write failure on `s42` and `s43`), after which `s44` ran sequentially on GPU0 and finished cleanly (`rc=0`). In a second session, `checkpoints/` was symlinked to `/tmp/checkpoints` with **zero changes** to data, splits, seeds, or hyperparameters, and both `s42` and `s43` completed cleanly.
-
 ---
 
 ## 3. One-Shot Frozen Test Evaluation
