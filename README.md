@@ -146,7 +146,7 @@ spans = pipe("ADA Universitetinin nümayəndələri 15 may 2026-cı ildə Bakıd
 
 - **[`azerbaijani-pii`](https://github.com/KazimMammadli/azerbaijani-pii)** — Personal-data (PII) detection and masking for Azerbaijani text (18 PII labels, synthetic document generator, GLiNER training, structural post-processor, and leakage evaluation).
 - **`azerbaijani-ner`** *(this repository; internal experiment/Kaggle codename `az-ner`)* — Leak-free supervised encoder NER (`xlm-roberta-large` / `base` + word-level IOB2 `LinearChainCRF` + deterministic `DATE` rules).
-- **`az-llm-extractor`** *(in preparation)* — Guided JSON structured extraction (`Ollama` / `vLLM`) and Label Studio pre-labeling benchmarked against fine-tuned XLM-R.
+- **[`az-llm-extractor`](https://github.com/KazimMammadli/az-llm-extractor)** — Guided JSON structured extraction (`Ollama` / `vLLM`), kNN few-shot prompting, logprob confidence calibration, QLoRA fine-tuning, and Label Studio pre-labeling benchmarked against fine-tuned XLM-R.
 
 ## Licence
 
