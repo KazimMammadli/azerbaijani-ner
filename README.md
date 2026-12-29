@@ -4,7 +4,7 @@
 
 Named entity recognition for Azerbaijani text (`PER`, `ORG`, `LOC`, plus rule-based `DATE`): a leakage audit of WikiANN `az`, a union-find leak-free group re-split of human-corrected `azWikiNER`, a pure-PyTorch word-level IOB2 `LinearChainCRF` head on `xlm-roberta-large` and `base`, and evaluation across lowercase, ALL-CAPS, homoglyph, and entity-free text.
 
-> **Model weights and third-party corpora (`azWikiNER`, external entity-free negatives) are not released.** There is no hosted demo or API. This repository holds the auditing, re-splitting, training, evaluation, and inference code, annotation guidelines, pre-registered study reports, and the 200-sentence multi-domain benchmark (`data/benchmarks/`).
+> **Model weights and third-party corpora (`azWikiNER`, external entity-free negatives) are not released.** There is no hosted demo or API. This repository holds the auditing, re-splitting, training, evaluation, and inference code, annotation guidelines, pre-registered study reports, and the 200-sentence multi-domain benchmark (`data/benchmarks/`, also [on Hugging Face](https://huggingface.co/datasets/kazimammad/azerbaijani-ner-benchmark)).
 
 ## Results at a glance
 
@@ -108,7 +108,7 @@ More in [`MODEL_CARD.md`](MODEL_CARD.md#limitations).
 | Path | Content |
 |---|---|
 | `src/` | `crf.py` (IOB2 `LinearChainCRF`), `train.py`, `predict.py`, `infer.py` (`NERPipeline` CLI), `resplit.py`, `audit.py`, `augment.py`, `text.py`, `dates.py`, `metrics.py`, `negatives.py` |
-| `data/benchmarks/` | Frozen 200-sentence multi-domain benchmark (`generalization_val.jsonl`, `generalization_test.jsonl`) and SHA-256 `MANIFEST.json` |
+| `data/benchmarks/` | Frozen 200-sentence multi-domain benchmark (`generalization_val.jsonl`, `generalization_test.jsonl`) and SHA-256 `MANIFEST.json`; also a [Hugging Face dataset](https://huggingface.co/datasets/kazimammad/azerbaijani-ner-benchmark) |
 | `data/resplit/` | Group re-split checksums (`MANIFEST.json`) and cluster assignments (`groups.json`; CoNLL text splits regenerated locally) |
 | `kaggle/` | Deterministic Kaggle kernel generator (`make_kernel.py`), dataset bundler, MLflow run importer, and v1/v2 job specs |
 | `scripts/` | Benchmark builder with cross-split leakage checks (`build_generalization_bench.py`) |

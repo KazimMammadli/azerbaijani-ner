@@ -44,7 +44,7 @@ Out of scope:
   - `val_gold.conll`: `1,676` sentences (`1,428` groups)
   - `test_gold.conll`: `1,677` sentences (`1,428` groups)
 - **Negatives & v2 train-only augmentations:** `3,000` entity-free sentences from `az_negatives_pool.jsonl` (`neg_ratio ≈ 0.1831`), `2×` `ORG` oversampling (`+1,683`), `2×` hard-empty oversampling (`+744`), seeded lowercase (`12%`) and ALL-CAPS (`6%`) views, and Wikipedia quote normalization (`10%`, `src/augment.py`).
-- **Multi-domain diagnostic sets (`data/benchmarks/`):** `100` validation + `100` test author-written sentences (`4 × 25` across `news_official`, `informal_lowercase`, `allcaps_official`, `hard_negatives`), verified by `tests/test_benchmarks.py` to have zero sentence, template, or entity overlap with each other and zero sentence overlap with `resplit` and `az_negatives`.
+- **Multi-domain diagnostic sets (`data/benchmarks/`, [Hugging Face](https://huggingface.co/datasets/kazimammad/azerbaijani-ner-benchmark)):** `100` validation + `100` test author-written sentences (`4 × 25` across `news_official`, `informal_lowercase`, `allcaps_official`, `hard_negatives`), verified by `tests/test_benchmarks.py` to have zero sentence, template, or entity overlap with each other and zero sentence overlap with `resplit` and `az_negatives`.
 
 ## Evaluation
 
